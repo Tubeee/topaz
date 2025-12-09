@@ -12,6 +12,7 @@ let package = Package(
     products: [
         .library(name: "App", targets: ["App"]),
         .library(name: "BluetoothNative", targets: ["BluetoothNative"]),
+        .library(name: "TopazExtension", targets: ["TopazExtension"]),
     ],
     dependencies: [
         .package(url: "https://github.com/groue/Semaphore.git", from: "0.1.0")
@@ -218,6 +219,16 @@ let package = Package(
         .target(
             name: "TestHelpers",
             dependencies: []
+        ),
+
+        .target(
+            name: "TopazExtension",
+            dependencies: [
+                "BluetoothEngine",
+                "JsMessage",
+                "BluetoothNative",
+                "BluetoothClient",
+            ]
         ),
 
         .target(
