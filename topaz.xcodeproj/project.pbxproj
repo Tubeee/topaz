@@ -9,6 +9,27 @@
 /* Begin PBXBuildFile section */
 		0B201D952CC0387700C3C24C /* BluetoothNative in Frameworks */ = {isa = PBXBuildFile; productRef = 0B201D942CC0387700C3C24C /* BluetoothNative */; };
 		0BBFA01A2CB4A044009CD974 /* App in Frameworks */ = {isa = PBXBuildFile; productRef = 0BBFA0192CB4A044009CD974 /* App */; };
+		'1EF0865CD0A04952B14AC495' = {
+			isa = PBXBuildFile;
+			fileRef = 7200F457EE69443BA3A48585 /* TopazExtension.appex */;
+			settings = {
+				ATTRIBUTES = (
+					RemoveHeadersOnCopy,
+				);
+			};
+		};
+		'27C3D91065D74B4C866E0A79' = {
+			isa = PBXBuildFile;
+			fileRef = D762D636267D4ED7B406796C /* TopazExtension/ExtensionHandlerBridge.swift */;
+		};
+		'69F01B7F4293443A8090ADEB' = {
+			isa = PBXBuildFile;
+			productRef = 892FA838E4F446FBAEC89548;
+		};
+		'F776184565CD42B087EFD183' = {
+			isa = PBXBuildFile;
+			fileRef = E816F2DF66A04A06B04DC11B /* lib/Sources/WebView/Resources/Generated/BluetoothPolyfill.js */;
+		};
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -26,17 +47,62 @@
 			remoteGlobalIDString = 0BB6F08C2CB496C9003C34A1;
 			remoteInfo = topaz;
 		};
+		'4F1DBF607F1F4DD9951BFD07' = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0BB6F0852CB496C9003C34A1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D764BDB49F2A4C9686AC071A /* TopazExtension */;
+			remoteInfo = TopazExtension;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1EF0865CD0A04952B14AC495,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		0B4109EE2CB49D71004B4F37 /* lib */ = {isa = PBXFileReference; lastKnownFileType = wrapper; path = lib; sourceTree = "<group>"; };
 		0BB6F08D2CB496C9003C34A1 /* topaz.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = topaz.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0BB6F09D2CB496CA003C34A1 /* topazTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = topazTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		0BB6F0A72CB496CA003C34A1 /* topazUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = topazUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		'7200F457EE69443BA3A48585' = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.app-extension";
+			includeInIndex = 0;
+			path = TopazExtension.appex;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		'97CEEDFA189C480C8E760909' = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			path = TopazExtension/Info.plist;
+			sourceTree = "<group>";
+		};
+		'D762D636267D4ED7B406796C' = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			path = TopazExtension/ExtensionHandlerBridge.swift;
+			sourceTree = "<group>";
+		};
+		'E816F2DF66A04A06B04DC11B' = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.javascript;
+			path = lib/Sources/WebView/Resources/Generated/BluetoothPolyfill.js;
+			sourceTree = "<group>";
+		};
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		0BFDB76A2CCB2668003E0F8D /* Exceptions for "Topaz" folder in "topaz" target */ = {
+		0BFDB76A2CCB2668003E0F8D = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
@@ -46,24 +112,9 @@
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		0BB6F08F2CB496C9003C34A1 /* Topaz */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				0BFDB76A2CCB2668003E0F8D /* Exceptions for "Topaz" folder in "topaz" target */,
-			);
-			path = Topaz;
-			sourceTree = "<group>";
-		};
-		0BB6F0A02CB496CA003C34A1 /* TopazTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TopazTests;
-			sourceTree = "<group>";
-		};
-		0BB6F0AA2CB496CA003C34A1 /* TopazUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = TopazUITests;
-			sourceTree = "<group>";
-		};
+		0BB6F08F2CB496C9003C34A1 /* Topaz */ = {isa = PBXFileSystemSynchronizedRootGroup; exceptions = (0BFDB76A2CCB2668003E0F8D, ); path = Topaz; sourceTree = "<group>"; };
+		0BB6F0A02CB496CA003C34A1 /* TopazTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = TopazTests; sourceTree = "<group>"; };
+		0BB6F0AA2CB496CA003C34A1 /* TopazUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = TopazUITests; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -90,6 +141,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		'96423918F27C4753BAC4ECF3' = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69F01B7F4293443A8090ADEB,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -102,6 +161,7 @@
 				0BB6F08E2CB496C9003C34A1 /* Products */,
 				0B4109EE2CB49D71004B4F37 /* lib */,
 				0BBFA0182CB4A044009CD974 /* Frameworks */,
+				3BA24EEE9322790B599E625C /* TopazExtension */,
 			);
 			sourceTree = "<group>";
 		};
@@ -120,6 +180,13 @@
 			children = (
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		3BA24EEE9322790B599E625C /* TopazExtension */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = TopazExtension;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -195,6 +262,26 @@
 			productReference = 0BB6F0A72CB496CA003C34A1 /* topazUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		'D764BDB49F2A4C9686AC071A' = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8F560C4C6FBE4293B97AE2A6;
+			buildPhases = (
+				1E96305679E04D178D2A6B60,
+				96423918F27C4753BAC4ECF3,
+				DBD213F57EF547BC93F894A6,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TopazExtension;
+			packageProductDependencies = (
+				892FA838E4F446FBAEC89548,
+			);
+			productName = TopazExtension;
+			productReference = 7200F457EE69443BA3A48585 /* TopazExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -235,6 +322,7 @@
 				0BB6F08C2CB496C9003C34A1 /* topaz */,
 				0BB6F09C2CB496CA003C34A1 /* topazTests */,
 				0BB6F0A62CB496CA003C34A1 /* topazUITests */,
+				D764BDB49F2A4C9686AC071A,
 			);
 		};
 /* End PBXProject section */
@@ -258,6 +346,14 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		'DBD213F57EF547BC93F894A6' = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F776184565CD42B087EFD183,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -285,6 +381,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		'1E96305679E04D178D2A6B60' = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				27C3D91065D74B4C866E0A79,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -297,6 +401,10 @@
 			isa = PBXTargetDependency;
 			target = 0BB6F08C2CB496C9003C34A1 /* topaz */;
 			targetProxy = 0BB6F0A82CB496CA003C34A1 /* PBXContainerItemProxy */;
+		};
+			isa = PBXTargetDependency;
+			target = D764BDB49F2A4C9686AC071A /* TopazExtension */;
+			targetProxy = 4F1DBF607F1F4DD9951BFD07;
 		};
 /* End PBXTargetDependency section */
 
@@ -551,6 +659,44 @@
 			};
 			name = Release;
 		};
+		'523CA175C5574870B7CDFC6F' = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TopazExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.juullabs.topaz.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Debug;
+		};
+		'90FA5752B61A4535ACD5CF0A' = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "";
+				CODE_SIGN_STYLE = Automatic;
+				INFOPLIST_FILE = TopazExtension/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.juullabs.topaz.Extension;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = macosx;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WRAPPER_EXTENSION = appex;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -590,6 +736,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		'8F560C4C6FBE4293B97AE2A6' = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				523CA175C5574870B7CDFC6F /* Debug */,
+				90FA5752B61A4535ACD5CF0A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -600,6 +755,10 @@
 		0BBFA0192CB4A044009CD974 /* App */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = App;
+		};
+		'892FA838E4F446FBAEC89548' = {
+			isa = XCSwiftPackageProductDependency;
+			productName = TopazExtension;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};
